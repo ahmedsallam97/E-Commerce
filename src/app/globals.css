@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color-scheme: light;
+}
+
+body {
+    background: radial-gradient(120% 120% at 18% 20%, #e4f0ff 0%, #f3f7ff 42%, #ffffff 70%);
+    @apply text-ink antialiased font-body;
+}
+
+.container-responsive {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+.card-surface {
+    @apply bg-white/90 shadow-card rounded-xl border border-slate-100/80 backdrop-blur;
+}
+
+.section-title {
+    @apply text-2xl font-semibold text-ink tracking-tight;
+}
